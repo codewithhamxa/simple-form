@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHAY Photography – Booking Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📸 SHAY Photography – Contact & Booking Form</h1>
+    <p class="subtitle">Let’s Capture Something Beautiful</p>
+    <form id="bookingForm" onsubmit="emailSent(); reset(); return false;">
+
+      <!-- Contact Details -->
+      <h2>Contact Details</h2>
+      <input type="text" name="fullName" placeholder="Your Full Name" required />
+      <input type="text" name="partnerName" placeholder="Partner’s Name (if applicable)" />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+
+      <!-- Event Details -->
+      <h2>Event Details</h2>
+      <input type="date" name="eventDate" required />
+      <select name="eventType" required style="width: 100%;">
+        <option value="">Select Type of Event</option>
+        <option>Wedding</option>
+        <option>Micro Wedding</option>
+        <option>Elopement</option>
+        <option>Civil Ceremony</option>
+        <option>Engagement Session</option>
+        <option>Maternity Shoot</option>
+        <option>Sweet 16 / Quinceañera</option>
+        <option>Bar/Bat Mitzvah</option>
+        <option>Corporate Event</option>
+        <option>Other</option>
+      </select>
+      <input type="text" name="location" placeholder="Event Location(s)" required />
+      <input type="text" name="gettingReady" placeholder="Getting Ready Location (if different)" />
+      <input type="text" name="guestCount" placeholder="Estimated Guest Count" />
+
+      <!-- Coverage & Preferences -->
+<section class="preferences-section">
+  <h2>Coverage & Preferences</h2>
+
+  <p>Photography Coverage Needed:</p>
+  <div class="radio-group">
+    <label><input type="radio" name="coverage" value="Ceremony only" /> Ceremony only</label>
+    <label><input type="radio" name="coverage" value="Ceremony & reception" /> Ceremony & reception</label>
+    <label><input type="radio" name="coverage" value="Full day" /> Full day</label>
+    <label><input type="radio" name="coverage" value="Few hours only" /> Few hours only</label>
+    <label><input type="radio" name="coverage" value="Not sure yet" /> Not sure yet</label>
+  </div>
+
+  <p>Add-Ons You’re Interested In:</p>
+  <div class="checkbox-group">
+    <label><input type="checkbox" name="addons" value="Engagement or couple’s session" /> Engagement or couple’s session</label>
+    <label><input type="checkbox" name="addons" value="Second photographer" /> Second photographer</label>
+    <label><input type="checkbox" name="addons" value="Bridal portraits" /> Bridal portraits</label>
+    <label><input type="checkbox" name="addons" value="Prints or albums" /> Prints or albums</label>
+    <label><input type="checkbox" name="addons" value="Videography services" /> Videography services</label>
+    <label><input type="checkbox" name="addons" value="Other" /> Other</label>
+  </div>
+
+  <p>Preferred Photography Style:</p>
+  <div class="radio-group">
+    <label><input type="radio" name="style" value="Candid/documentary" /> Candid/documentary</label>
+    <label><input type="radio" name="style" value="Editorial/posed" /> Editorial/posed</label>
+    <label><input type="radio" name="style" value="A mix of both" /> A mix of both</label>
+    <label><input type="radio" name="style" value="Not sure yet" /> Not sure yet</label>
+  </div>
+</section>
+
+      <textarea name="keyMoments" placeholder="Key Moments You Want Captured"></textarea>
+      <textarea name="mindful" placeholder="Anything to Avoid or Be Mindful Of?"></textarea>
+      <input type="text" name="referral" placeholder="How Did You Hear About SHAY Photography?" />
+      <input type="text" name="budget" placeholder="Budget Range (Optional)" />
+      <textarea name="notes" placeholder="Any Other Notes or Vision You’d Like to Share?"></textarea>
+
+      <!-- Booking Note -->
+      <p class="booking-note">
+        💬 <strong>Booking Note:</strong> To officially book the date, a retainer is required. We accept Zelle, Apple Pay, Venmo, Cash App, credit/debit, or PayPal. Once the retainer is sent, please text <strong>513-417-7892</strong> with:<br /><br />
+        - Your names<br />
+        - Event date<br />
+        - Package or session selected<br /><br />
+        That message will officially lock in your date.
+      </p>
+
+      <button type="submit">Submit Booking Request</button>
+    </form>
+  </div>
+  <script src="https://smtpjs.com/v3/smtp.js">
+</script>
+  <script src="app.js"></script>
+</body>
+</html>
